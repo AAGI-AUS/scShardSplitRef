@@ -39,9 +39,9 @@ Authors:
 
 Other contributors:
 
-- Curtin University ([ROR](https://ror.org/02n415q13)) \[funder,
-  copyright holder\]
+- Curtin University (ROR: 02n415q13, `https://ror.org/02n415q13`)
+  \[funder, copyright holder\]
 
-- Grains Research and Development Corporation
-  ([ROR](https://ror.org/02xwr1996)) (GRDC Project CUR2210-005OPX
-  (AAGI-CU)) \[funder, copyright holder\]
+- Grains Research and Development Corporation (ROR: 02xwr1996,
+  `https://ror.org/02xwr1996`) (GRDC Project CUR2210-005OPX (AAGI-CU))
+  \[funder, copyright holder\]

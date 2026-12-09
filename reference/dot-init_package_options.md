@@ -1,4 +1,4 @@
-# Initialize package options (internal)
+# Initialise package options (internal)
 
 Extracted from `.onLoad()` to allow direct testing.
 

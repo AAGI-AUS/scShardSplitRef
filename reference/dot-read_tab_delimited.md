@@ -59,7 +59,7 @@ Data frame, exactly as returned by
 
 Deliberately narrow in scope: each caller keeps its own file-exists
 check, column-count check, column naming, and error messages exactly as
-before, so this changes no external behavior, message, or signature –
+before, so this changes no external behaviour, message, or signature –
 only the duplicated
 [`read.table()`](https://rdrr.io/r/utils/read.table.html) invocation
 itself.
