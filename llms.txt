@@ -14,7 +14,7 @@ file used by `cellranger-arc mkref` using bedtools.
 To familiarise yourself with the package and the workflow for preparing
 reference genome sequence (FASTA) and gene annotation (GTF) files for
 Cell Ranger ARC, we suggest starting with the algorithm
-[description](https://IrinaVKuznetsova.github.io/scShardSplitRef/vignettes/scShardSplitRefDetailedAlgorithm.Rmd)
+[description](https://aagi-aus.github.io/scShardSplitRef/articles/scShardSplitRefDetailedAlgorithm.html)
 and [a guided walk
 through](https://aagi-aus.github.io/scShardSplitRef/articles/scShardSplitRef.html).
 
