@@ -41,8 +41,9 @@ Suggests:
 VignetteBuilder: 
     knitr
 Config/Needs/build: moodymudskipper/devtag
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
 Config/testthat/edition: 3
 Encoding: UTF-8
+Language: en-AU
 Roxygen: list(markdown = TRUE, roclets = c("collate", "namespace", "rd",
     "devtag::dev_roclet"))
