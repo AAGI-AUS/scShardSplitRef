@@ -19,7 +19,7 @@ and [a guided walk
 through](https://aagi-aus.github.io/scShardSplitRef/articles/scShardSplitRef.html).
 
 **Available on CRAN:**
-[scShardSplitRef](https://cran.r-project.org/web/packages/scShardSplitRef/index.html)
+[scShardSplitRef](https://CRAN.R-project.org/package=scShardSplitRef)
 
 ## **Problem Overview**
 
