@@ -12,12 +12,11 @@ the tool's chromosome size limits.
 
 Useful links:
 
-- <https://irinavkuznetsova.github.io/scShardSplitRef/>
+- <https://AAGI-AUS.github.io/scShardSplitRef/>
 
-- <https://github.com/IrinaVKuznetsova/scShardSplitRef>
+- <https://github.com/AAGI-AUS/scShardSplitRef>
 
-- Report bugs at
-  <https://github.com/IrinaVKuznetsova/scShardSplitRef/issues>
+- Report bugs at <https://github.com/AAGI-AUS/scShardSplitRef/issues>
 
 ## Author
 
