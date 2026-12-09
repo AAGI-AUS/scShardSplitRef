@@ -1,9 +1,3 @@
----
-output: github_document
----
-
-<!-- README.md is generated from README.Rmd. Please edit that file -->
-
 ## **scShardSplitRef**
 
 *scShardSplitRef* designed for researchers working with multiome single-cell
@@ -16,20 +10,15 @@ file containing the split chromosomes/contigs, which can be directly processed
 by `cellranger-arc mkref`. We also provide guidance on how to split a FASTA file
 used by `cellranger-arc mkref` using bedtools.
 
-<<<<<<< HEAD
-To familiarise yourself with the package and the workflow for preparing reference genome sequence (FASTA) and gene annotation (GTF) files for Cell Ranger ARC, we suggest starting with the algorithm [description](https://aagi-aus.github.io/scShardSplitRef/articles/scShardSplitRefDetailedAlgorithm.html) and [a guided walk through](https://aagi-aus.github.io/scShardSplitRef/articles/scShardSplitRef.html).  
-
-**Available on CRAN:** [scShardSplitRef](https://CRAN.R-project.org/package=scShardSplitRef)
-=======
 To familiarise yourself with the package and the workflow for preparing
 reference genome sequence (FASTA) and gene annotation (GTF) files for Cell
 Ranger ARC, we suggest starting with the algorithm
-[description](vignettes/scShardSplitRefDetailedAlgorithm.Rmd) and [a guided walk
-through](vignettes/scShardSplitRef.Rmd).
+[description](https://aagi-aus.github.io/scShardSplitRef/articles/scShardSplitRefDetailedAlgorithm.html)
+and [a guided walk
+through](https://aagi-aus.github.io/scShardSplitRef/articles/scShardSplitRef.html).
 
 **Available on CRAN:**
-[scShardSplitRef](https://cran.r-project.org/package=scShardSplitRef)
->>>>>>> 3237bc7 (fix: spelling and formatting of MD file)
+[scShardSplitRef](https://CRAN.R-project.org/package=scShardSplitRef)
 
 ## **Problem Overview**
 
@@ -142,21 +131,10 @@ The format of the centromere coordinates file is a tab-delimited 3-column file, 
 
 ## Usage Guide
 
-<<<<<<< HEAD
-A step-by-step guide can be found in the vignettes:
-- **Real-world example:** barley *(Hordeum vulgare)*, wheat *(Triticum aestivum)* and faba bean *(Vicia faba)* [the Tutorials.zip folder on the vignettes branch](https://github.com/IrinaVKuznetsova/scShardSplitRef/tree/validation-tutorials/vignettes)
-
-
-> Note on parameter selection in *determine_split_regions()*. In real world scenarios users should consider picking  `clearance = 900 (2 x 150 bp reads with up to a 600 bp insert size)`, and `shift_by in the region of 1000 to 4000` to ensure the algorithm can easily walk through a whole gene if needed.
-=======
-A step-by-step guide can be found in the vignettes: - **Toy example
-(algorithm):** a quick introduction to understand the **split algorithm**
-[vignette toy](vignettes/scShardSplitRefDetailedAlgorithm.Rmd) - **Real-world
-example: subset barley** [vignette quickstart](vignettes/scShardSplitRef.Rmd) -
-**Real-world example:** barley *(Hordeum vulgare)*, wheat *(Triticum aestivum)*
-and faba bean *(Vicia faba)* [the Tutorials.zip folder on the vignettes
+A step-by-step guide can be found in the vignettes: - **Real-world example:**
+barley *(Hordeum vulgare)*, wheat *(Triticum aestivum)* and faba bean *(Vicia
+faba)* [the Tutorials.zip folder on the vignettes
 branch](https://github.com/IrinaVKuznetsova/scShardSplitRef/tree/validation-tutorials/vignettes)
->>>>>>> 3237bc7 (fix: spelling and formatting of MD file)
 
 > Note on parameter selection in *determine_split_regions()*. In real world
 > scenarios users should consider picking
