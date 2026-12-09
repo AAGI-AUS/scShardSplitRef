@@ -107,8 +107,8 @@ The function performs the following steps:
 #> Preparing split regions from
 #> /home/runner/work/_temp/Library/scShardSplitRef/extdata/AlgorithmToy.bed and
 #> /home/runner/work/_temp/Library/scShardSplitRef/extdata/AlgorithmToy.gtf into
-#> /tmp/RtmpY80HL3/split_regions.bed (`limit` = 536870912, `shift_by` = 1,
+#> /tmp/Rtmp2qFGQp/split_regions.bed (`limit` = 536870912, `shift_by` = 1,
 #> `clearance` = 1).
 #> Built 10 split intervals across 7 chromosomes and wrote them to
-#> /tmp/RtmpY80HL3/split_regions.bed.
+#> /tmp/Rtmp2qFGQp/split_regions.bed.
 ```

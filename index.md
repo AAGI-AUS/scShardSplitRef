@@ -163,8 +163,7 @@ citation("scShardSplitRef")
 #> A BibTeX entry for LaTeX users is
 #>
 #>   @Manual{,
-#>     title = {scShardSplitRef: Build Custom Reference Genome for Single-Cell Multiome ATAC and
-#> Gene Expression Data of Large-Genome Species.},
+#>     title = {scShardSplitRef: gene-aware sharding of large chromosomes},
 #>     author = {Irina Kuznetsova and Luke Pembleton and Luca Curci and Adam H. Sparks},
 #>     note = {R package version 0.1.0},
 #>   }
