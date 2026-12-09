@@ -16,7 +16,7 @@ reference genome sequence (FASTA) and gene annotation (GTF) files for
 Cell Ranger ARC, we suggest starting with the algorithm
 [description](https://IrinaVKuznetsova.github.io/scShardSplitRef/vignettes/scShardSplitRefDetailedAlgorithm.Rmd)
 and [a guided walk
-through](https://IrinaVKuznetsova.github.io/scShardSplitRef/vignettes/scShardSplitRef.Rmd).
+through](https://aagi-aus.github.io/scShardSplitRef/articles/scShardSplitRef.html).
 
 **Available on CRAN:**
 [scShardSplitRef](https://cran.r-project.org/web/packages/scShardSplitRef/index.html)
