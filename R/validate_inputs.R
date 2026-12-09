@@ -74,7 +74,7 @@
 #'
 #' Deliberately narrow in scope: each caller keeps its own file-exists
 #' check, column-count check, column naming, and error messages exactly as
-#' before, so this changes no external behavior, message, or signature --
+#' before, so this changes no external behaviour, message, or signature --
 #' only the duplicated `read.table()` invocation itself.
 #'
 #' @param file Character: path to read from. Exactly one of `file`/`text`

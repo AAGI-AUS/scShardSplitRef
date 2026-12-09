@@ -2,7 +2,7 @@
 % Please edit documentation in R/zzz.R
 \name{.init_package_options}
 \alias{.init_package_options}
-\title{Initialize package options (internal)}
+\title{Initialise package options (internal)}
 \usage{
 .init_package_options()
 }
