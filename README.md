@@ -116,8 +116,6 @@ The format of the centromere coordinates file is a tab-delimited 3-column file, 
 ## Usage Guide
 
 A step-by-step guide can be found in the vignettes:
-- **Toy example (algorithm):** a quick introduction to understand the **split algorithm** [vignette toy](vignettes/scShardSplitRefDetailedAlgorithm.Rmd) 
-- **Real-world example: subset barley** [vignette quickstart](vignettes/scShardSplitRef.Rmd)
 - **Real-world example:** barley *(Hordeum vulgare)*, wheat *(Triticum aestivum)* and faba bean *(Vicia faba)* [the Tutorials.zip folder on the vignettes branch](https://github.com/IrinaVKuznetsova/scShardSplitRef/tree/validation-tutorials/vignettes)
 
 
