@@ -11,9 +11,9 @@ Splits chromosomes of large-genome species into smaller shards that respect the 
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://irinavkuznetsova.github.io/scShardSplitRef/}
-  \item \url{https://github.com/IrinaVKuznetsova/scShardSplitRef}
-  \item Report bugs at \url{https://github.com/IrinaVKuznetsova/scShardSplitRef/issues}
+  \item \url{https://AAGI-AUS.github.io/scShardSplitRef/}
+  \item \url{https://github.com/AAGI-AUS/scShardSplitRef}
+  \item Report bugs at \url{https://github.com/AAGI-AUS/scShardSplitRef/issues}
 }
 
 }
