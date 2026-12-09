@@ -128,15 +128,9 @@ coordinates.
 
 ## Usage Guide
 
-A step-by-step guide can be found in the vignettes: - **Toy example
-(algorithm):** a quick introduction to understand the **split
-algorithm** [vignette
-toy](https://IrinaVKuznetsova.github.io/scShardSplitRef/vignettes/scShardSplitRefDetailedAlgorithm.Rmd) -
-**Real-world example: subset barley** [vignette
-quickstart](https://IrinaVKuznetsova.github.io/scShardSplitRef/vignettes/scShardSplitRef.Rmd) -
-**Real-world example:** barley *(Hordeum vulgare)*, wheat *(Triticum
-aestivum)* and faba bean *(Vicia faba)* [the Tutorials.zip folder on the
-vignettes
+A step-by-step guide can be found in the vignettes: - **Real-world
+example:** barley *(Hordeum vulgare)*, wheat *(Triticum aestivum)* and
+faba bean *(Vicia faba)* [the Tutorials.zip folder on the vignettes
 branch](https://github.com/IrinaVKuznetsova/scShardSplitRef/tree/validation-tutorials/vignettes)
 
 > Note on parameter selection in *determine_split_regions()*. In real
